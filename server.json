@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.apoltar/killrate-mcp",
+  "title": "KillRate.wiki Startup Survival & Competitor Forensics MCP",
+  "description": "Query 210k+ startup survival rates, SaaS graveyard analogues, pricing diffs, and growth playbooks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://killrate.wiki/mcp",
+  "repository": {
+    "url": "https://github.com/apoltar/killrate-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.killrate.wiki/mcp"
+    }
+  ]
+}

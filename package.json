@@ -1,0 +1,46 @@
+{
+  "name": "@killrate/mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.apoltar/killrate-mcp",
+  "description": "Official Model Context Protocol (MCP) stdio bridge and remote server manifest for KillRate.wiki — startup survival rates, SaaS graveyard forensics, historical /pricing diffs & growth playbooks.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://killrate.wiki/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/apoltar/killrate-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/apoltar/killrate-mcp/issues"
+  },
+  "bin": {
+    "killrate-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "startup-survival",
+    "saas",
+    "competitive-intelligence",
+    "pricing-intelligence",
+    "ai-agents"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
